@@ -1,5 +1,7 @@
 # UI5 sample app with custom controls and bindings
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 Many informations about how to write custom controls and how to bind data using SAP's Open UI5 are spread all over the web. This is my private reminder how something actually "works". I just started with UI5 and will keep this up-to-date as I learn something new.
 
 So basically, this will be a sample app showing some tips, tricks and best practices.
